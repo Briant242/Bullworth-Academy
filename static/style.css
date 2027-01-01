@@ -1,0 +1,10 @@
+.btn-bd-primary {
+  --bs-btn-font-weight: 600;
+  --bs-btn-color: #ffffff;              /* Tulisan putih */
+  --bs-btn-bg: #0b192c;                 /* Background Bullworth Navy */
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #162d4d;           /* Navy lebih terang saat hover */
+  --bs-btn-focus-shadow-rgb: 212, 175, 55;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: #07111e;          /* Navy lebih gelap saat diklik */
+}
